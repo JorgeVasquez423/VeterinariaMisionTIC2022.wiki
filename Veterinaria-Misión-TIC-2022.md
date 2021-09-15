@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de a Veterinaria Misión TIC 2022!
+# Bienvenido a la wiki!
 
 Atención de veterinaria de animales domésticos por agendamiento
 
